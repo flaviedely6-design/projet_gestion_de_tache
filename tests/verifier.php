@@ -1,5 +1,6 @@
 
 <?php
+// Verification de la structure HTML et des scripts du projet.
 
 $html = file_get_contents(__DIR__ . '/../index.html');
 $css  = file_get_contents(__DIR__ . '/../style.css');
